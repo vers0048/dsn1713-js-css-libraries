@@ -9,8 +9,46 @@ body {
 }
 
 .hero {
-  background: linear-gradient(160deg, var(--market-navy) 0%, #2b3f6b 100%);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding: 4rem 0;
+}
+
+.hero::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(20, 33, 61, 0.78), rgba(20, 33, 61, 0.56));
+  content: "";
+}
+
+.hero-swiper {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.hero-slide {
+  background-position: center;
+  background-size: cover;
+}
+
+.hero-slide-market {
+  background-image: url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=85");
+}
+
+.hero-slide-food {
+  background-image: url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=2000&q=85");
+}
+
+.hero-slide-music {
+  background-image: url("https://images.unsplash.com/photo-1501387388411-0e3c9f8c3d6c?auto=format&fit=crop&w=2000&q=85");
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 2;
 }
 
 .eyebrow {

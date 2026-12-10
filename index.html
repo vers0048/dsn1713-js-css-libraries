@@ -6,29 +6,63 @@
   <title>Lakeside Night Market</title>
 
   <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 
-  <!-- Add your libraries' stylesheet links here -->
 
+
+
+          <!-- cdn links -->
+
+
+          <!-- animate.css -->
+          <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+            <!-- aos aka animate on swipe -->
+          <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+        />
+
+
+
+  
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="hero text-center text-light">
+    <div class="swiper hero-swiper" aria-hidden="true">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide hero-slide hero-slide-market"></div>
+        <div class="swiper-slide hero-slide hero-slide-food"></div>
+        <div class="swiper-slide hero-slide hero-slide-music"></div>
+      </div>
+    </div>
+
     <div class="container py-5">
       <p class="eyebrow mb-2">Fridays, June to September</p>
 
-      <h1 class="display-4 fw-bold mb-3">
-        <span id="hero-title">Lakeside Night Market</span>
+      <h1 class="display-4 fw-bold mb-3 animate__animated animate__bounce">
+        <span id="hero-title ">Lakeside Night Market</span>
       </h1>
 
       <p class="lead mb-4">Local food, makers and music on the waterfront, 6 pm to midnight.</p>
-
       <a href="#" class="btn btn-warning btn-lg me-2">See the vendors</a>
       <a href="#" class="btn btn-outline-light btn-lg">Plan your visit</a>
     </div>
   </header>
+
+
+
+<!-- 
+<h1 class="animate__animated animate__bounce">bounce me</h1> -->
+
+
+
+
+
 
   <main>
     <section id="vendors" class="py-5">
@@ -83,7 +117,21 @@
     </section>
   </main>
 
-  <footer class="py-4 text-center">
+
+<!-- <div data-aos="fade-up"> fading when you scroll</div> -->
+<!-- data-aos-once="true"       this eans it stops dissapearing when i stop activly scrolling, definatly not good for a usable website so there now its true cuz i was a lie before apparently  -->
+
+
+
+
+
+
+
+
+
+
+
+  <footer class="py-4 text-center" data-aos="fade-up" data-aos-once="true">
     <div class="container">
       <p class="mb-0">&copy; 2026 Lakeside Night Market. All rights reserved.</p>
     </div>
@@ -93,8 +141,15 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Add your libraries' scripts here -->
+<!-- animate on swipe -->
+              <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+              <script>
+                AOS.init();
+              </script>
+
 
   <!-- Add any setup code your libraries need here, after their scripts -->
+ 
 
 </body>
 </html>
